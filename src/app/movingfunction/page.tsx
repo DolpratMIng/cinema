@@ -1,7 +1,7 @@
 "use client";
-import { use, useState } from "react";
+import { useState } from "react";
 
-function page() {
+function Page() {
   const [color, setColor] = useState("green");
 
   return (
@@ -30,4 +30,4 @@ function page() {
   );
 }
 
-export default page;
+export default Page;

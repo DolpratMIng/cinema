@@ -32,7 +32,7 @@ function page() {
               <div className="ml-3">
                 <span className="text-blue-500">import</span> {"{useState}"}{" "}
                 <span className="text-blue-500">from</span>{" "}
-                <span className="text-green-700">"react"</span>;
+                <span className="text-green-700">&quot;react&quot;</span>;
               </div>
             </div>
           </div>
@@ -65,13 +65,13 @@ function page() {
               <div className="ml-3 mt-5">
                 <span className="text-blue-500">import</span> {"{useState}"}{" "}
                 <span className="text-blue-500">from</span>{" "}
-                <span className="text-green-700">"react"</span>;
+                <span className="text-green-700">&quot;react&quot;</span>;
               </div>
 
               <div className="ml-3 mt-5">
                 <code>
                   function page() {"{"} <br />
-                  &nbsp;&nbsp;const [color, setColor] = useState(""); <br />
+                  &nbsp;&nbsp;const [color, setColor] = useState(&quot;&quot;); <br />
                   {"}"}
                 </code>
               </div>
@@ -98,8 +98,8 @@ function page() {
                   <div>{"<>"}</div>
                   <div>{"      <h1>My favorite color is {color}!</h1>\n"}</div>
                   <div>
-                    {
-                      '      <button type="button" onClick={() => setColor("blue")}>'
+                  {
+                       '      <button type="button" onClick={() => setColor(&quot;blue&quot;)}>'
                     }
                   </div>
                   <div>{"        Blue\n"}</div>

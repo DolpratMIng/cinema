@@ -2,7 +2,7 @@
 import React from "react";
 import { useState } from "react";
 
-function page() {
+function Page() {
   const [count, setCount] = useState(0);
 
   return (
@@ -26,4 +26,4 @@ function page() {
   );
 }
 
-export default page;
+export default Page;

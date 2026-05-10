@@ -12,13 +12,13 @@ function page() {
           <p>When I was 6.</p>
           <p>My sister was half my age.</p>
           <p>Now I am 70.</p>
-          <p>How old's my sister.</p>
+          <p>How old&apos;s my sister.</p>
         </div>
 
         <div className="text-white text-2xl p-5">
           <p>--------------------</p>
-          <p>Facebook's comment answer: 35 is the answer.</p>
-          <p>Let's have hard one next time.</p>
+          <p>Facebook&apos;s comment answer: 35 is the answer.</p>
+          <p>Let&apos;s have hard one next time.</p>
           <p>Half is half. Go back to school.</p>
         </div>
       </div>

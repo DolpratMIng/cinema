@@ -3,7 +3,7 @@ import React, { useEffect } from "react";
 import { CodeBlock } from "@/components/ui/code-block";
 import Button from "@/components/ui/buttonmenu";
 
-function page() {
+function Page() {
   const preview1 = `async function myFunction() {
   return "Hello";
 }`;
@@ -56,22 +56,6 @@ async function doChores(){
 
 doChores();`;
 
-  const code2 = `setTimeout(function() { myFunction("I love You !!!"); }, 3000);
-
-function myFunction(value) {
-  document.getElementById("demo").innerHTML = value;
-}`;
-
-  const code3 = `setInterval(myFunction, 1000);
-
-function myFunction() {
-  let d = new Date();
-  document.getElementById("demo").innerHTML=
-  d.getHours() + ":" +
-  d.getMinutes() + ":" +
-  d.getSeconds();
-}`;
-
   useEffect(() => {
     document.title = "Asyn/Await";
   }, []);
@@ -84,7 +68,7 @@ function myFunction() {
         </h1>
         <section className="text-xl/[50px] text-black font-bold mb-10">
           <p className="text-2xl">
-            "async and await make promises easier to write"
+            &quot;async and await make promises easier to write&quot;
           </p>
           <p>
             <span className="text-white font-bold">async</span> makes a function
@@ -156,4 +140,4 @@ function myFunction() {
   );
 }
 
-export default page;
+export default Page;

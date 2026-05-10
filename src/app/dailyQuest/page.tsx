@@ -3,7 +3,7 @@ import React from "react";
 import { useState } from "react";
 import ButtonMenu from "@/components/ui/buttonmenu";
 
-function page() {
+function Page() {
   // create date
   const currentDate = new Date();
 
@@ -20,7 +20,7 @@ function page() {
 
   const [dailyEntryCount, setDailyEntryCount] = useState(0);
   const [streakCount, setStreakCount] = useState(0);
-  const [latestEntry, setLatestEntry] = useState(formattedDateTime);
+  const [latestEntry] = useState(formattedDateTime);
 
   //function alert
   function acceptQuest() {
@@ -49,4 +49,4 @@ function page() {
   );
 }
 
-export default page;
+export default Page;

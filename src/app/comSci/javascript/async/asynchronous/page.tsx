@@ -3,8 +3,7 @@ import React, { useEffect } from "react";
 import { CodeBlock } from "@/components/ui/code-block";
 import Button from "@/components/ui/buttonmenu";
 
-function page() {
-  document.title = "Asynchronous";
+function Page() {
   const code1 = `setTimeout(myFunction, 3000);
 
 function myFunction() {
@@ -103,4 +102,4 @@ function myFunction() {
   );
 }
 
-export default page;
+export default Page;

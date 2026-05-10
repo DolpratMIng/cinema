@@ -14,7 +14,7 @@ function page() {
         </div>
 
         <div className="text-white font-bold text-xl p-5 border border-green-500 w-64 rounded-xl bg-green-500 ml-auto text-center h-[80px]">
-          <p>Hi, Yes I'm!</p>
+          <p>Hi, Yes I&apos;m!</p>
         </div>
 
         <div className="text-black font-bold  p-5 border border-white w-96 rounded-xl bg-white text-xl h-[120px]">

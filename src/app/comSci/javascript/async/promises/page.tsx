@@ -3,7 +3,7 @@ import React, { useEffect } from "react";
 import { CodeBlock } from "@/components/ui/code-block";
 import Button from "@/components/ui/buttonmenu";
 
-function page() {
+function Page() {
   const code1 = `function myDisplayer(some) {
   document.getElementById("demo").innerHTML = some;
 }
@@ -87,8 +87,8 @@ walkDog()
           JavaScript<span className="text-white"> Promises</span>
         </h1>
         <section className="text-xl/[50px] text-black font-bold mb-10">
-          <p>"Producing code" is code that can take some time.</p>
-          <p>"Consuming code" is code that must wait for the result.</p>
+          <p>&quot;Producing code&quot; is code that can take some time.</p>
+          <p>&quot;Consuming code&quot; is code that must wait for the result.</p>
           <p>
             A Promise is an Objext that links Producing code and Consuming code.
           </p>
@@ -187,4 +187,4 @@ walkDog()
   );
 }
 
-export default page;
+export default Page;

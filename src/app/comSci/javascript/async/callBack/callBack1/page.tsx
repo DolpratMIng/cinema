@@ -45,7 +45,7 @@ myCalculator(5, 5, myDisplayer);
       num2: number,
       myCallback: (result: number) => void
     ) {
-      let sum = num1 + num2;
+      const sum = num1 + num2;
       myCallback(sum);
     }
 

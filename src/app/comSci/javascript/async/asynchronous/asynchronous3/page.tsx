@@ -37,7 +37,7 @@ function myFunction() {
     setInterval(myFunction, 1000);
 
     function myFunction() {
-      let d = new Date();
+      const d = new Date();
       const demoElement = document.getElementById("demo");
       if (demoElement) {
         demoElement.innerHTML =

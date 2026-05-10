@@ -1,10 +1,13 @@
 "use client";
-import React from "react";
+import React, { useEffect } from "react";
 import { CodeBlock } from "@/components/ui/code-block";
 import Button from "@/components/ui/buttonmenu";
 
-function page() {
-  document.title = "JavaScript Callbacks";
+function Page() {
+  useEffect(() => {
+    document.title = "JavaScript Callbacks";
+  }, []);
+
   const code1 = `function myDisplayer(some) {
   document.getElementById("demo").innerHTML = some;
 }
@@ -91,4 +94,4 @@ function removeNeg(numbers, callback) {
   );
 }
 
-export default page;
+export default Page;

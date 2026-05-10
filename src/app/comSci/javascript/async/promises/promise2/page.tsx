@@ -31,7 +31,7 @@ myPromise.then(function(value) {
   useEffect(() => {
     document.title = "promises2";
 
-    const myPromise = new Promise(function (myResolve, myReject) {
+    const myPromise = new Promise(function (myResolve) {
       setTimeout(function () {
         myResolve("I love You !!");
       }, 3000);

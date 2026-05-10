@@ -50,8 +50,8 @@ myPromise.then(
       }
     }
 
-    let myPromise = new Promise(function (myResolve, myReject) {
-      let x = 0;
+    const myPromise = new Promise(function (myResolve, myReject) {
+      const x = 0;
 
       // some code (try to change x to 5)
 
